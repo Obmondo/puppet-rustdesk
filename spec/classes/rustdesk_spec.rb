@@ -12,7 +12,7 @@ describe 'rustdesk' do
             'client_version' => '1.5.3',
             'client_extra_dependencies' => [],
             'server_enable' => false,
-            'server_version' => '1.8.7',
+            'server_version' => '1.8.8',
             'server_extra_dependencies' => [],
           }
         end
