@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install Cocogito
-        uses: cocogitto/cocogitto-action@v4.1.0
+        uses: cocogitto/cocogitto-action@v4.2.0
         with:
           command: get-version
 
@@ -28,7 +28,7 @@ jobs:
         run: cog changelog --at ${{ github.ref_name }} -t full_hash > GITHUB_CHANGELOG.md
 
       - name: Upload github release
-        uses: softprops/action-gh-release@v3.0.2
+        uses: softprops/action-gh-release@v3.0.5
         with:
           body_path: GITHUB_CHANGELOG.md
           tag_name: ${{ github.ref_name }}
