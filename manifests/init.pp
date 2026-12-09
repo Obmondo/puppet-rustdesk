@@ -40,7 +40,7 @@
 #     client_enable  => true,  
 #     client_version => '1.5.5',  
 #     server_enable  => true,  
-#     server_version => '1.7.2',  
+#     server_version => '1.8.8',  
 #   }  
 #  
 # @example Basic usage with defaults  
