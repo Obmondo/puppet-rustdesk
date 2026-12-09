@@ -8,10 +8,14 @@
     "github-actions"
   ],
   "semanticCommits": "enabled",
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Dependency Dashboard",
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Dependency Dashboard"
+  },
+  "vulnerabilityAlerts": {
+    "enabled": false
+  },
   "reviewers": [
-    "VILJkid",
     "ashish1099"
   ],
   "commitBody": "Signed-off-by: Sidharth Jawale <sidharth@obmondo.com>",
